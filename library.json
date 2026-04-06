@@ -1,0 +1,9 @@
+{
+"name": "SafeSerial",
+"version": "1.0.0",
+"description": "Non-blocking Serial library for Arduino platforms",
+"keywords": ["serial", "esp32", "non-blocking", "logging"],
+"frameworks": ["arduino"],
+"platforms": ["espressif32", "atmelavr", "atmelsam"]
+}
+
